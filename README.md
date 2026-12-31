@@ -32,7 +32,16 @@ The objective was to transform raw transactional data into meaningful insights t
 - **Product Categories:** Clothing & Apparel, Food, and Electronics & Gadgets lead in order volume.
 - **Customer Spending:** Unmarried customers generate approximately ₹6.22 crore in revenue.
 
+## Key Visualizations
 
+### 1. Occupation-wise Earnings
+![Occupation-wise Earnings](./Graphs/Occupation%20wise%20Earnings.png)
+
+### 2. Married Earnings
+![Married Earnings](./Graphs/Married%20Earning.png)
+
+### 3. Zone-wise Orders
+![Zone-wise Orders](./Graphs/Zone%20wise%20Orders.png)
 ## Technical Stack
 
 **Python | Pandas | NumPy | Matplotlib | Seaborn | JupyterLab**
